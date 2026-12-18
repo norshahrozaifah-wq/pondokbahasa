@@ -604,13 +604,13 @@ var SB=[`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#fff3c4
 var cv=document.getElementById('gc'),c=cv.getContext('2d'),W=720,G=300,tp,Q,qi,sc,lv,st='idle',bl=[],P={x:40,y:264,w:26,h:36,vx:0,vy:0,on:true},K={},lk=1,q,pol=.9,tr=[],TX=[40,100,160,220,280,340,400,460,520,580,640,700];
 var gq=document.getElementById('gq'),gf=document.getElementById('gf'),gs=document.getElementById('gs'),gt=document.getElementById('gt');
 Object.keys(D).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){tp=k;[].forEach.call(gt.children,function(z){z.setAttribute('aria-pressed',z===b)});Q=D[k];qi=0;sc=0;lv=3;pol=.9;tr=[];st='play';nq()};gt.appendChild(b)});
-function hud(){gs.textContent='Markah: '+sc+' \u00b7 Nyawa: '+'\u221e'+' \u00b7 Soalan '+(qi+1)+' / '+Q.length+' \u00b7 Udara bersih: '+Math.round((1-pol)*100)+'%'}
+function hud(){gs.textContent='Markah: '+sc+' \u00b7 Nyawa: '+'\u2764'.repeat(Math.max(lv,0))+' \u00b7 Soalan '+(qi+1)+' / '+Q.length+' \u00b7 Udara bersih: '+Math.round((1-pol)*100)+'%'}
 function nq(){lk=0;gf.textContent='';P.x=40;P.y=264;P.vx=P.vy=0;q=Q[qi];gq.innerHTML=q[0].replace('___','<u>&nbsp;?&nbsp;</u>');hud();
 c.font='800 18px "Baloo 2",sans-serif';var o=q.slice(1).sort(function(){return Math.random()-.5}),cx=[120,360,600];
 bl=o.map(function(t,i){var w=Math.max(96,c.measureText(t).width+28);return{t:t,w:w,x:cx[i]-w/2,y:[150,175,200][Math.floor(Math.random()*3)],c:'#ffc933'}})}
-function pick(b){lk=1;var ok=b.t===q[1];if(ok){sc++;pol=Math.max(0,pol-.09);tr.push({x:TX[(sc-1)%12],t:Date.now()})}else{pol=Math.min(1,pol+.08)}bl.forEach(function(z){if(z.t===q[1])z.c='#2fa56b'});if(!ok)b.c='#ff6b57';P.vy=3;
+function pick(b){lk=1;var ok=b.t===q[1];if(ok){sc++;pol=Math.max(0,pol-.09);tr.push({x:TX[(sc-1)%12],t:Date.now()})}else{lv--;pol=Math.min(1,pol+.08)}bl.forEach(function(z){if(z.t===q[1])z.c='#2fa56b'});if(!ok)b.c='#ff6b57';P.vy=3;
 gf.textContent=ok?'Betul! Tahniah.':'Belum tepat. Jawapan: '+q[1];hud();
-setTimeout(function(){if(qi>=Q.length-1){st='end';lk=1;gq.textContent='Tamat! Markah anda: '+sc+' / '+Q.length;rek('Selamatkan Bandar ('+tp+')',sc,Q.length);gf.textContent=pol<.2?'Hebat! Bandar sudah bersih dan hijau. Pilih topik untuk main lagi.':'Bandar masih berasap. Pilih topik dan cuba lagi untuk menyelamatkannya.'}else{qi++;nq()}},1300)}
+setTimeout(function(){if(lv<=0||qi>=Q.length-1){st='end';lk=1;gq.textContent='Tamat! Markah anda: '+sc+' / '+Q.length;rek('Selamatkan Bandar ('+tp+')',sc,Q.length);gf.textContent=pol<.2?'Hebat! Bandar sudah bersih dan hijau. Pilih topik untuk main lagi.':'Bandar masih berasap. Pilih topik dan cuba lagi untuk menyelamatkannya.'}else{qi++;nq()}},1300)}
 function up(){P.vx=(K.r?4:0)-(K.l?4:0);if(K.j&&P.on){P.vy=-12.5;P.on=false}P.vy+=0.65;P.x+=P.vx;P.y+=P.vy;if(P.y>=G-P.h){P.y=G-P.h;P.vy=0;P.on=true}P.x=Math.max(0,Math.min(W-P.w,P.x));
 if(st==='play'&&!lk)bl.forEach(function(b){if(!lk&&P.x<b.x+b.w&&P.x+P.w>b.x&&P.y<b.y+44&&P.y+P.h>b.y)pick(b)})}
 function mx(a,b,t){return Math.round(a+(b-a)*t)}
