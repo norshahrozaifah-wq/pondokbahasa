@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pondok Bahasa – Bahasa Melayu Sekolah Rendah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f8ff;--paper:#fff;--ink:#1d2b3a;--muted:#546577;--line:#cfe3f6;--blue:#2f7de1;--yellow:#ffc933;--green:#2fa56b;--coral:#ff6b57;--margin:#ff9d94;
+--h:'Baloo 2','Trebuchet MS',sans-serif;--b:'Nunito','Segoe UI',sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a26;--paper:#1a2736;--ink:#eaf2fb;--muted:#9fb3c8;--line:#2a3b50;--margin:#9a4a45}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));height:100%}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--b)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--h);line-height:1.15;margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:3px solid var(--yellow)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:21}
+nav{display:flex;align-items:center;gap:10px;height:62px;overflow-x:auto}
+.logo{font:800 22px var(--h);text-decoration:none;white-space:nowrap;margin-right:auto}
+.logo span{color:var(--blue)}
+nav a:not(.logo){text-decoration:none;font:800 15px var(--h);white-space:nowrap;padding:7px 16px;border-radius:999px;background:var(--blue);color:#fff}
+nav a:not(.logo):hover{filter:brightness(1.12)}
+nav a.go{background:var(--yellow);color:#1d2b3a}
+.hero{padding:56px 0 40px}
+.nmf{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.nmf label{font:800 18px var(--h);flex-basis:100%}
+.nmf input{flex:1 1 220px;font:600 17px var(--b);padding:12px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.rs{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.rs div{background:var(--bg);border-radius:14px;padding:10px 16px;font-weight:800;color:var(--muted)}
+.rs b{display:block;font:800 26px var(--h);color:var(--blue)}
+.rl{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:8px}
+.rl li{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg);border-radius:12px;padding:10px 14px;border-left:6px solid var(--green)}
+.rl li.low{border-left-color:var(--coral)}
+.rl li.empty{border-left-color:var(--line);color:var(--muted)}
+.rl small{color:var(--muted);display:block}
+.rl span{font:800 20px var(--h);white-space:nowrap}
+.info{background:var(--paper);border-radius:22px;padding:22px;margin-bottom:24px;box-shadow:0 8px 0 var(--line);border:3px solid var(--c,var(--blue))}
+.info h3{font-size:23px;margin-bottom:12px}
+.info h4{font:800 19px var(--h);margin:18px 0 10px}
+.ig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.ig div{background:var(--bg);border-radius:16px;padding:14px;text-align:center}
+.ig .e{font-size:32px;line-height:1.2;display:block}
+.ig b{display:block;font:800 19px var(--h);color:var(--blue)}
+.ig small{display:block;color:var(--muted);font-size:14px;line-height:1.4}
+.ig em{display:block;font-style:normal;font-weight:800;font-size:14px;margin-top:6px}
+.fx{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;font:800 19px var(--h);margin:4px 0 16px;text-align:center}
+.fx span{background:var(--c,var(--yellow));padding:8px 16px;border-radius:12px;color:#1d2b3a}
+.fx span small{display:block;font:700 12px var(--b);opacity:.8}
+.fx i{font-style:normal;color:var(--muted);font-size:24px}
+.ingat{margin:16px 0 0;background:#fff3c4;color:#1d2b3a;border-radius:14px;padding:12px 16px;font-weight:700}
+.ingat b{font-family:var(--h)}
+.guru{background:var(--paper);border-radius:22px;padding:20px;box-shadow:0 8px 0 var(--line);text-align:center}
+.guru h3{font-size:26px;margin-bottom:12px}
+.guru .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.guru figure{margin:0}
+.guru svg{width:100%;height:auto;display:block}
+.guru figcaption{font:800 18px var(--h);margin-top:6px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,62px);font-weight:800}
+.hero h1 mark{background:linear-gradient(transparent 55%,var(--yellow) 55%);color:inherit;padding:0 4px}
+.hero p{color:var(--muted);font-size:19px;max-width:46ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font:800 17px var(--h);text-decoration:none;background:var(--blue);color:#fff;border:0;cursor:pointer}
+.btn.alt{background:var(--yellow);color:#1d2b3a}
+/* notebook page = the memorable element */
+.note{background:var(--paper);border-radius:10px;padding:22px 22px 22px 58px;box-shadow:0 8px 0 var(--line);position:relative;
+background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);line-height:32px;transform:rotate(1.5deg)}
+.note::before{content:"";position:absolute;left:40px;top:0;bottom:0;width:2px;background:var(--margin)}
+.note b{font:800 22px var(--h)}
+.note .tick{color:var(--green);font-weight:800}
+.note small{color:var(--muted)}
+section{padding:48px 0}
+.title{margin-bottom:26px}
+.title h2{font-size:clamp(28px,4vw,40px)}
+.title p{color:var(--muted);margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--paper);border-radius:18px;padding:22px;text-decoration:none;border-top:8px solid var(--c);display:block;transition:transform .15s}
+.card:hover{transform:translateY(-4px)}
+.card .ic{font-size:34px;line-height:1}
+.card h3{font-size:22px;margin:10px 0 4px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.levels{display:flex;flex-wrap:wrap;gap:10px}
+.levels button{font:800 16px var(--h);padding:10px 20px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.levels button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+#lvlinfo{margin-top:14px;background:var(--paper);border-radius:14px;padding:16px 20px}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.flip{min-height:150px;border-radius:18px;border:0;padding:20px;text-align:left;cursor:pointer;font:600 17px/1.4 var(--b);color:#1d2b3a;background:var(--c)}
+.flip b{display:block;font:800 21px/1.2 var(--h);margin-bottom:6px}
+.flip em{font-style:normal;font-size:13px;opacity:.75;display:block;margin-top:10px}
+.pic{background:rgba(255,255,255,.55);border-radius:12px;margin-bottom:12px;height:120px;display:flex;justify-content:center;overflow:hidden}
+.pic svg{height:100%;width:auto}
+.quiz{background:var(--paper);border-radius:22px;padding:28px;box-shadow:0 8px 0 var(--line)}
+.q{font:800 clamp(24px,4vw,34px) var(--h);margin:6px 0 18px}
+.q u{display:inline-block;min-width:90px;text-align:center;text-decoration-color:var(--coral);text-decoration-thickness:3px;color:var(--blue)}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts button{font:800 18px var(--h);padding:10px 22px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opts button.ok{background:var(--green);border-color:var(--green);color:#fff}
+.opts button.no{background:var(--coral);border-color:var(--coral);color:#fff}
+#fb{min-height:28px;font-weight:800;margin:14px 0 0}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.tips div{background:var(--paper);border-radius:14px;padding:16px;border-left:6px solid var(--yellow)}
+.tips b{font-family:var(--h);font-size:18px}
+.az button{padding:6px 13px;font-size:15px;border-radius:10px}
+#ks,#ss{width:100%;font:600 18px var(--b);padding:12px 18px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);margin-bottom:14px}
+#kc,#sc{color:var(--muted);margin:14px 0 10px;font-weight:800}
+#kl,#sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px;align-items:start}
+details{background:var(--paper);border-radius:14px;border-left:8px solid var(--yellow);padding:12px 16px}
+details[open]{border-left-color:var(--green)}
+summary{font:800 18px/1.3 var(--h);cursor:pointer}
+details p{margin:8px 0 0;color:var(--muted)}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.box{background:var(--paper);border-radius:16px;padding:20px;border-top:8px solid var(--c)}
+.box h3{font-size:21px;margin-bottom:6px}
+.box p{margin:6px 0;font-size:16px}
+.box i{font-style:normal;font-weight:800;color:var(--blue)}
+.essay{background:var(--paper);border-radius:18px;padding:22px 22px 22px 58px;margin-top:18px;position:relative;background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);line-height:32px}
+.essay::before{content:"";position:absolute;left:40px;top:0;bottom:0;width:2px;background:var(--margin)}
+.essay h3{font-size:22px}
+.dd{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.bin{min-height:130px;border-radius:16px;border:3px dashed var(--line);background:var(--bg);padding:10px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.bin h4{flex-basis:100%;margin:0;font:800 19px var(--h)}
+.bin.hot{border-color:var(--blue);background:var(--paper)}
+.tray{display:flex;flex-wrap:wrap;gap:10px;min-height:60px;padding:12px;border-radius:16px;background:var(--bg);border:2px solid var(--line)}
+.chip{font:800 17px var(--h);padding:8px 16px;border-radius:12px;background:var(--yellow);color:#1d2b3a;cursor:grab;touch-action:none;user-select:none;border:3px solid transparent;text-align:left}
+.chip.sel{border-color:var(--blue)}
+.chip.drag{position:fixed;z-index:50;box-shadow:0 8px 16px rgba(0,0,0,.3);cursor:grabbing;margin:0}
+.chip.ok{background:var(--green);color:#fff;cursor:default}
+.chip.no{background:var(--coral);color:#fff}
+.cloze{background:var(--paper);border-radius:18px;padding:24px;box-shadow:0 8px 0 var(--line)}
+.cloze h3{font-size:24px;margin-bottom:8px}
+.cloze p{line-height:2.4;margin:0 0 10px}
+.bl{font:700 16px var(--b);padding:4px 8px;border-radius:8px;border:2px solid var(--blue);background:var(--bg);color:var(--ink);max-width:100%}
+.bl.ok{border-color:var(--green);background:#d9f3e4;color:#1d2b3a}
+.bl.no{border-color:var(--coral);background:#ffe0dc;color:#1d2b3a}
+.ans{color:var(--green);font-weight:800}
+footer{background:var(--paper);border-top:3px solid var(--yellow);padding:28px 0;color:var(--muted);text-align:center;font-size:15px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.note{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#atas">Pondok <span>Bahasa</span></a>
+<a href="#atas">Menu Utama</a><a href="#rekod" id="nmn">Rekod Aktiviti Anda</a><a href="#topik">Topik</a><a class="go" href="#permainan">Jom Main</a>
+</nav></div></header>
+
+<main id="atas">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Belajar Bahasa Melayu itu <mark>seronok!</mark></h1>
+</div>
+<div class="guru"><h3>Jom bersama Guru Anda</h3><div class="duo">
+<figure><svg viewBox="0 0 200 220" role="img" aria-label="Kartun Cikgu Puteri"><circle cx="100" cy="110" r="96" fill="#ffe3ee"/><path d="M22 220Q26 158 100 150Q174 158 178 220Z" fill="#ece8e1"/><path d="M60 160L84 220H70L46 172ZM140 160L116 220H130L154 172Z" fill="#d7d2c8"/><path d="M100 26C54 26 44 76 48 116C52 150 70 168 100 172C130 168 148 150 152 116C156 76 146 26 100 26Z" fill="#d9b2a0"/><path d="M68 150Q100 190 132 150L124 220H76Z" fill="#cfa491"/><ellipse cx="100" cy="104" rx="36" ry="42" fill="#f7d6c4"/><path d="M64 92Q66 58 100 58Q134 58 136 92Q120 70 100 70Q80 70 64 92Z" fill="#d9b2a0"/><path d="M70 84Q100 64 130 84" stroke="#4a3530" stroke-width="3" fill="none"/><path d="M76 86Q85 82 93 86M107 86Q115 82 124 86" stroke="#6b4a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="85" cy="100" r="4.5" fill="#3b2b55"/><circle cx="115" cy="100" r="4.5" fill="#3b2b55"/><circle cx="86.5" cy="98.5" r="1.5" fill="#fff"/><circle cx="116.5" cy="98.5" r="1.5" fill="#fff"/><g fill="#c9b8ff" fill-opacity=".3" stroke="#7a7a84" stroke-width="2.5"><rect x="70" y="88" width="28" height="24" rx="6"/><rect x="102" y="88" width="28" height="24" rx="6"/></g><path d="M98 96H102" stroke="#7a7a84" stroke-width="2.5"/><path d="M100 106Q97 114 101 116" stroke="#d9a58e" stroke-width="2" fill="none"/><circle cx="78" cy="120" r="7" fill="#f59a9a" opacity=".5"/><circle cx="122" cy="120" r="7" fill="#f59a9a" opacity=".5"/><path d="M86 124Q100 140 114 124Z" fill="#fff" stroke="#d0614f" stroke-width="3" stroke-linejoin="round"/><g fill="#f8f5ee" stroke="#c9c2b5"><circle cx="68" cy="112" r="2.5"/><circle cx="66" cy="126" r="2.5"/><circle cx="66" cy="140" r="2.5"/><circle cx="68" cy="154" r="2.5"/><circle cx="72" cy="168" r="2.5"/><circle cx="76" cy="182" r="2.5"/><circle cx="80" cy="196" r="2.5"/><circle cx="132" cy="112" r="2.5"/><circle cx="134" cy="126" r="2.5"/><circle cx="134" cy="140" r="2.5"/><circle cx="132" cy="154" r="2.5"/><circle cx="128" cy="168" r="2.5"/><circle cx="124" cy="182" r="2.5"/><circle cx="120" cy="196" r="2.5"/></g></svg><figcaption>Cikgu Puteri</figcaption></figure>
+<figure><svg viewBox="0 0 200 220" role="img" aria-label="Kartun Cikgu Sha"><circle cx="100" cy="110" r="96" fill="#dfe6ff"/><path d="M22 220Q26 158 100 150Q174 158 178 220Z" fill="#20232d"/><path d="M58 162L86 220H74L44 176ZM142 162L114 220H126L156 176Z" fill="#30343f"/><path d="M100 26C56 26 46 76 50 116C54 150 70 168 100 174C130 168 146 150 150 116C154 76 144 26 100 26Z" fill="#2c3170"/><path d="M66 148Q100 196 134 148L120 220H80Z" fill="#262a63"/><ellipse cx="100" cy="106" rx="33" ry="42" fill="#e0ad8a"/><path d="M66 94Q68 60 100 60Q132 60 134 94Q118 72 100 72Q82 72 66 94Z" fill="#2c3170"/><path d="M78 92Q86 87 94 91M106 91Q114 87 122 92" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M80 102Q87 96 94 102Q87 106 80 102ZM106 102Q113 96 120 102Q113 106 106 102Z" fill="#2a1a12"/><circle cx="88.5" cy="100.5" r="1.3" fill="#fff"/><circle cx="114.5" cy="100.5" r="1.3" fill="#fff"/><path d="M100 108Q97 116 102 118" stroke="#c08a68" stroke-width="2" fill="none"/><circle cx="80" cy="120" r="6" fill="#e88a8a" opacity=".35"/><circle cx="120" cy="120" r="6" fill="#e88a8a" opacity=".35"/><path d="M89 127Q100 137 111 127Q100 131 89 127Z" fill="#c2455a"/><rect x="118" y="186" width="38" height="12" rx="2" fill="#151821" stroke="#fff" stroke-width="1.5"/><path d="M123 192H151" stroke="#fff" stroke-width="2"/></svg><figcaption>Cikgu Sha</figcaption></figure>
+</div></div>
+</div></div>
+
+<section id="rekod"><div class="wrap">
+<div class="title"><h2>Rekod aktiviti anda</h2><p>Isi nama anda. Markah setiap permainan dan kuiz akan disimpan dalam peranti ini.</p></div>
+<div class="quiz">
+<form id="nmf" class="nmf"><label for="nmi">Nama anda</label><input id="nmi" maxlength="40" autocomplete="name" placeholder="Contoh: Aisyah"><button class="btn" type="submit">Simpan nama</button></form>
+<p id="nmh" aria-live="polite" style="font-weight:800;margin:14px 0 0"></p>
+<div class="rs" id="rs"></div>
+<ol class="rl" id="rl"></ol>
+<button class="btn alt" id="rc" type="button">Padam rekod</button>
+</div></div></section>
+
+<section id="topik"><div class="wrap">
+<div class="title"><h2>Semua yang anda perlukan</h2><p>Klik satu topik untuk mula belajar.</p></div>
+<div class="grid">
+<a class="card" href="#peribahasa" style="--c:var(--coral)"><div class="ic">📜</div><h3>Peribahasa</h3><p>Pepatah, bidalan, perumpamaan dan maknanya.</p></a>
+<a class="card" href="#penjodoh" style="--c:var(--blue)"><div class="ic">🔢</div><h3>Penjodoh Bilangan</h3><p>Seekor, sebuah, sebatang dan banyak lagi.</p></a>
+<a class="card" href="#" style="--c:var(--yellow)"><div class="ic">🧩</div><h3>Simpulan Bahasa</h3><p>Kata yang maknanya berbeza daripada ayat biasa.</p></a>
+<a class="card" href="#" style="--c:var(--green)"><div class="ic">🏷️</div><h3>Kata Nama dan Kata Kerja</h3><p>Kenal jenis kata dengan contoh yang jelas.</p></a>
+<a class="card" href="#" style="--c:var(--blue)"><div class="ic">✍️</div><h3>Imbuhan</h3><p>Awalan, akhiran dan apitan: me-, ber-, -kan, -an.</p></a>
+<a class="card" href="#kamus" style="--c:var(--green)"><div class="ic">📚</div><h3>Kamus Peribahasa</h3><p>100 peribahasa dengan maksudnya. Cari dan klik.</p></a>
+<a class="card" href="#kamus-sb" style="--c:var(--yellow)"><div class="ic">🔎</div><h3>Kamus Simpulan Bahasa</h3><p>100 simpulan bahasa dengan maksudnya.</p></a>
+<a class="card" href="#ujiminda" style="--c:var(--coral)"><div class="ic">🧠</div><h3>Uji Minda!</h3><p>Isi tempat kosong dalam karangan dan uji semua topik.</p></a>
+</div></div></section>
+
+<section id="penjodoh"><div class="wrap">
+<div class="title"><h2>Penjodoh bilangan</h2><p>Penjodoh bilangan digunakan bersama angka untuk menyebut bilangan sesuatu benda.</p></div>
+<div class="info" style="--c:var(--blue)"><h3>📌 Nota ringkas</h3>
+<div class="fx"><span>tiga<small>bilangan</small></span><i>+</i><span>ekor<small>penjodoh</small></span><i>+</i><span>kucing<small>kata nama</small></span></div>
+<div class="ig">
+<div><span class="e">🐈</span><b>ekor</b><small>Untuk haiwan</small><em>kucing, ikan, burung</em></div>
+<div><span class="e">🏠</span><b>buah</b><small>Untuk benda besar</small><em>rumah, kereta, buku</em></div>
+<div><span class="e">✏️</span><b>batang</b><small>Untuk benda panjang</small><em>pensil, pokok, sungai</em></div>
+<div><span class="e">📄</span><b>helai</b><small>Untuk benda nipis</small><em>kertas, baju, daun</em></div>
+<div><span class="e">🍎</span><b>biji</b><small>Untuk benda kecil dan bulat</small><em>epal, telur, bola</em></div>
+<div><span class="e">🧒</span><b>orang</b><small>Untuk manusia</small><em>murid, guru, doktor</em></div>
+<div><span class="e">🌸</span><b>kuntum</b><small>Untuk bunga</small><em>mawar, orkid</em></div>
+<div><span class="e">👟</span><b>pasang</b><small>Untuk benda berpasangan</small><em>kasut, stokin</em></div>
+</div>
+<p class="ingat"><b>Ingat!</b> “Se-” bermaksud satu: seekor kucing, sebuah rumah, sehelai kertas.</p>
+</div>
+</div></section>
+
+<section id="peribahasa"><div class="wrap">
+<div class="title"><h2>Peribahasa pilihan</h2><p>Klik kad untuk melihat maksud dan contoh ayat.</p></div>
+<div class="info" style="--c:var(--coral)"><h3>📌 Nota ringkas</h3>
+<div class="fx"><span>susunan kata yang indah</span><i>+</i><span>makna tersirat</span><i>=</i><span>peribahasa</span></div>
+<div class="ig">
+<div><span class="e">🪞</span><b>Perumpamaan</b><small>Membandingkan sesuatu. Ada kata bagai, seperti atau umpama.</small><em>“Bagai aur dengan tebing”</em></div>
+<div><span class="e">💡</span><b>Bidalan</b><small>Mengandungi nasihat atau pengajaran.</small><em>“Malu bertanya sesat jalan”</em></div>
+<div><span class="e">🎵</span><b>Pepatah</b><small>Ringkas dan berirama.</small><em>“Hendak seribu daya, tak hendak seribu dalih”</em></div>
+<div><span class="e">🧩</span><b>Simpulan bahasa</b><small>Dua atau tiga perkataan dengan makna khas.</small><em>“panjang tangan”</em></div>
+</div>
+<p class="ingat"><b>Ingat!</b> Peribahasa ada makna tersurat (yang tertulis) dan makna tersirat (maksud sebenar).</p>
+</div>
+<div class="flips" id="fl"></div>
+</div></section>
+
+<section id="kamus"><div class="wrap">
+<div class="title"><h2>Kamus peribahasa</h2><p>100 peribahasa dengan maksudnya. Taip untuk mencari, pilih huruf, atau klik peribahasa untuk lihat maksud.</p></div>
+<input id="ks" type="search" placeholder="Cari peribahasa atau maksud, contohnya: sabar" aria-label="Cari peribahasa">
+<div class="levels az" id="ka"></div>
+<div id="kc" aria-live="polite"></div>
+<div id="kl"></div>
+</div></section>
+
+<section id="simpulan"><div class="wrap">
+<div class="title"><h2>Simpulan bahasa</h2><p>Dua perkataan atau lebih yang bersatu dan membawa makna baharu. Klik kad untuk lihat maksud.</p></div>
+<div class="info" style="--c:var(--yellow)"><h3>📌 Nota ringkas</h3>
+<div class="fx"><span>panjang</span><i>+</i><span>tangan</span><i>=</i><span>suka mencuri</span></div>
+<div class="ig">
+<div><span class="e">🔗</span><b>Bersatu</b><small>Dua perkataan atau lebih digabungkan.</small></div>
+<div><span class="e">✨</span><b>Makna baharu</b><small>Maksudnya berbeza daripada maksud asal setiap perkataan.</small></div>
+<div><span class="e">🔒</span><b>Tetap</b><small>Susunan perkataan tidak boleh ditukar.</small></div>
+<div><span class="e">💪</span><b>Anggota badan</b><small>Banyak menggunakan kata hati, kepala, tangan dan mulut.</small></div>
+</div>
+<p class="ingat"><b>Ingat!</b> “Kaki bangku” bukan kaki kerusi, tetapi orang yang tidak pandai bersukan.</p>
+</div>
+<div class="flips" id="sbf"></div>
+</div></section>
+
+<section id="kamus-sb"><div class="wrap">
+<div class="title"><h2>Kamus simpulan bahasa</h2><p>100 simpulan bahasa dengan maksudnya. Taip untuk mencari, pilih huruf, atau klik untuk lihat maksud.</p></div>
+<input id="ss" type="search" placeholder="Cari simpulan bahasa atau maksud, contohnya: marah" aria-label="Cari simpulan bahasa">
+<div class="levels az" id="sa"></div>
+<div id="sc" aria-live="polite"></div>
+<div id="sl"></div>
+</div></section>
+
+<section id="kata"><div class="wrap">
+<div class="title"><h2>Kata nama dan kata kerja</h2><p>Kenal jenis kata dengan contoh mudah.</p></div>
+<div class="info" style="--c:var(--green)"><h3>📌 Nota ringkas</h3>
+<div class="fx"><span>Ali<small>kata nama</small></span><span>makan<small>kata kerja</small></span><span>nasi<small>kata nama</small></span><span>panas<small>kata sifat</small></span></div>
+<div class="ig">
+<div><span class="e">🧸</span><b>Kata nama</b><small>Tanya: Apa? Siapa? Di mana?</small><em>buku, Ali, sekolah</em></div>
+<div><span class="e">🏃</span><b>Kata kerja</b><small>Tanya: Buat apa?</small><em>makan, berlari, menulis</em></div>
+<div><span class="e">🌈</span><b>Kata sifat</b><small>Tanya: Bagaimana?</small><em>cantik, tinggi, rajin</em></div>
+<div><span class="e">👆</span><b>Kata ganti nama</b><small>Menggantikan nama orang.</small><em>saya, anda, dia, mereka</em></div>
+</div>
+<p class="ingat"><b>Ingat!</b> Kata nama khas dimulakan dengan huruf besar: Ali, Johor, Sungai Pahang.</p>
+</div>
+<div class="boxes">
+<div class="box" style="--c:var(--blue)"><h3>Kata nama</h3><p>Nama orang, benda, haiwan, tempat atau perkara.</p><p><i>Kata nama am:</i> guru, buku, kucing, sekolah</p><p><i>Kata nama khas:</i> Ali, Malaysia, Sungai Kelang</p><p>Contoh: <i>Kucing</i> itu tidur di atas <i>meja</i>.</p></div>
+<div class="box" style="--c:var(--green)"><h3>Kata kerja</h3><p>Perkataan yang menunjukkan perbuatan.</p><p><i>Contoh:</i> makan, menulis, berlari, membaca</p><p>Contoh: Adik <i>membaca</i> buku dan kakak <i>menulis</i> nota.</p></div>
+<div class="box" style="--c:var(--yellow)"><h3>Kata sifat</h3><p>Perkataan yang menerangkan keadaan atau sifat.</p><p><i>Contoh:</i> cantik, tinggi, rajin, harum</p><p>Contoh: Bunga itu sangat <i>harum</i>.</p></div>
+<div class="box" style="--c:var(--coral)"><h3>Kata ganti nama</h3><p>Perkataan yang menggantikan nama orang.</p><p><i>Contoh:</i> saya, kamu, dia, kami, mereka</p><p>Contoh: <i>Mereka</i> belajar di sekolah.</p></div>
+</div></div></section>
+
+<section id="imbuhan"><div class="wrap">
+<div class="title"><h2>Imbuhan</h2><p>Imbuhan ialah huruf atau suku kata yang ditambah pada kata dasar untuk membentuk perkataan baharu.</p></div>
+<div class="info" style="--c:var(--blue)"><h3>📌 Nota ringkas</h3>
+<div class="fx"><span>kata dasar</span><i>+</i><span>imbuhan</span><i>=</i><span>kata terbitan</span></div>
+<div class="ig">
+<div><span class="e">⬅️</span><b>Awalan</b><small>Di depan kata dasar: me-, ber-, pe-, di-, ter-</small><em>baca → membaca</em></div>
+<div><span class="e">➡️</span><b>Akhiran</b><small>Di belakang kata dasar: -an, -kan, -i</small><em>makan → makanan</em></div>
+<div><span class="e">↔️</span><b>Apitan</b><small>Di depan dan di belakang: pe-...-an, ke-...-an</small><em>ajar → pelajaran</em></div>
+</div>
+<h4>Rumus awalan me-</h4>
+<div class="ig">
+<div><b>mem-</b><small>b, p, f</small><em>baca → membaca<br>pukul → memukul</em></div>
+<div><b>men-</b><small>c, d, j, t</small><em>cuci → mencuci<br>tulis → menulis</em></div>
+<div><b>meng-</b><small>a, e, i, o, u, g, h, k</small><em>ambil → mengambil<br>kira → mengira</em></div>
+<div><b>meny-</b><small>s</small><em>sapu → menyapu</em></div>
+<div><b>me-</b><small>l, m, n, r, w, y</small><em>lukis → melukis<br>rasa → merasa</em></div>
+</div>
+<p class="ingat"><b>Ingat!</b> Huruf p, t, k dan s di awal kata dasar akan hilang: pukul → memukul, tulis → menulis, kira → mengira, sapu → menyapu.</p>
+</div>
+<div class="boxes">
+<div class="box" style="--c:var(--blue)"><h3>Awalan me-</h3><p>baca &rarr; <i>membaca</i></p><p>Ibu <i>memasak</i> nasi.</p></div>
+<div class="box" style="--c:var(--green)"><h3>Awalan ber-</h3><p>lari &rarr; <i>berlari</i></p><p>Murid-murid <i>berlari</i> di padang.</p></div>
+<div class="box" style="--c:var(--yellow)"><h3>Awalan pe-</h3><p>jual &rarr; <i>penjual</i></p><p><i>Penjual</i> itu menjual sayur.</p></div>
+<div class="box" style="--c:var(--coral)"><h3>Akhiran -an</h3><p>makan &rarr; <i>makanan</i></p><p>Ayah membeli <i>makanan</i>.</p></div>
+<div class="box" style="--c:var(--blue)"><h3>Apitan pe-...-an</h3><p>ajar &rarr; <i>pelajaran</i></p><p>Saya suka <i>pelajaran</i> Bahasa Melayu.</p></div>
+<div class="box" style="--c:var(--green)"><h3>Apitan ke-...-an</h3><p>baik &rarr; <i>kebaikan</i></p><p>Kami berterima kasih atas <i>kebaikan</i> cikgu.</p></div>
+</div></div></section>
+
+<section id="permainan"><div class="wrap">
+<div class="title"><h2>Selamatkan Bandar Kita</h2><p>Bandar ini dipenuhi asap. Jawab dengan betul untuk membersihkan udara dan menanam pokok. Jawapan salah menjadikan asap lebih tebal. Ini sejajar dengan SDG 11: bandar dan komuniti yang mampan.</p></div>
+<div class="levels" id="gt" style="margin-bottom:14px"></div>
+<div class="quiz"><div id="gs">Pilih topik untuk mula.</div><div class="q" id="gq"></div>
+<canvas id="gc" width="720" height="360" aria-label="Skrin permainan" style="width:100%;height:auto;border-radius:18px;display:block;touch-action:none;background:#8fd0ff"></canvas>
+<div style="display:flex;gap:10px;justify-content:center;margin-top:12px" id="gp"><button class="btn" data-k="l" aria-label="Kiri" style="width:76px">&#9664;</button><button class="btn alt" data-k="j" aria-label="Lompat" style="width:76px">&#9650;</button><button class="btn" data-k="r" aria-label="Kanan" style="width:76px">&#9654;</button></div>
+<p id="gf" aria-live="polite" style="font-weight:800;min-height:26px;margin:12px 0 0"></p>
+<p style="color:var(--muted);font-size:15px;margin:4px 0 0">Papan kekunci: anak panah atau A dan D untuk bergerak, ruang atau W untuk melompat.</p></div>
+</div></section>
+
+<section id="kuiz"><div class="wrap">
+<div class="title"><h2>Kuiz Seret dan Lepas</h2><p>Seret perkataan ke kotak yang betul. Di telefon, ketik perkataan dahulu, kemudian ketik kotak.</p></div>
+<div class="levels" id="dt" style="margin-bottom:14px"></div>
+<div class="quiz"><div id="ds">Pilih topik untuk mula.</div>
+<div class="tray" id="dtr" style="margin-top:12px"></div>
+<div class="dd" id="db"></div>
+<p id="df" aria-live="polite" style="font-weight:800;min-height:26px;margin:6px 0 10px"></p>
+<button class="btn alt" id="dn" hidden>Main semula</button></div>
+</div></section>
+
+<section id="ujiminda"><div class="wrap">
+<div class="title"><h2>Uji Minda!</h2><p>Baca karangan ini dan pilih perkataan yang sesuai untuk setiap tempat kosong. Soalan meliputi penjodoh bilangan, imbuhan, jenis kata, simpulan bahasa dan peribahasa.</p></div>
+<div class="cloze"><h3>Gotong-royong di Taman</h3><div id="cz"></div></div>
+<div class="btns"><button class="btn" id="czc">Semak jawapan</button><button class="btn alt" id="czr">Cuba semula</button></div>
+<p id="czs" aria-live="polite" style="font-weight:800;min-height:26px;margin:14px 0 0"></p>
+</div></section>
+
+<section id="tip"><div class="wrap">
+<div class="title"><h2>Tip belajar</h2></div>
+<div class="tips">
+<div><b>Sedikit setiap hari</b><br>10 minit sehari lebih berkesan daripada sejam sekali seminggu.</div>
+<div><b>Cipta ayat sendiri</b><br>Gunakan setiap peribahasa dalam ayat tentang kehidupan anda.</div>
+<div><b>Baca kuat-kuat</b><br>Bunyi membantu kita ingat ejaan dan sebutan.</div>
+<div><b>Ulang kaji kesilapan</b><br>Jawapan yang salah ialah peluang untuk belajar.</div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">Pondok Bahasa · Dibina untuk murid sekolah rendah · Kandungan boleh disesuaikan mengikut sukatan DSKP</div></footer>
+
+<script>
+var RK='pondokBahasaRekod',R={nama:'',log:[]},rArm=0;
+try{var rx=JSON.parse(localStorage.getItem(RK));if(rx&&Array.isArray(rx.log))R=rx}catch(e){}
+function rsv(){try{localStorage.setItem(RK,JSON.stringify(R))}catch(e){}}
+function rek(a,s,n){R.log.unshift({a:a,s:s,n:n,t:Date.now()});R.log=R.log.slice(0,100);rsv();rrd()}
+function rrd(){var nm=R.nama||'';document.getElementById('nmi').value=nm;
+document.getElementById('nmh').textContent=nm?'Hai '+nm+'! Teruskan usaha anda.':'Belum ada nama. Isi nama anda untuk mula.';
+var l=R.log,rs=document.getElementById('rs'),rl=document.getElementById('rl');rs.innerHTML='';rl.innerHTML='';
+if(l.length){var p=l.map(function(r){return r.n?r.s/r.n*100:0}),av=Math.round(p.reduce(function(a,b){return a+b},0)/p.length),bs=Math.round(Math.max.apply(null,p));
+[['Aktiviti',l.length],['Purata',av+'%'],['Terbaik',bs+'%']].forEach(function(x){var d=document.createElement('div'),b=document.createElement('b');b.textContent=x[1];d.appendChild(b);d.appendChild(document.createTextNode(x[0]));rs.appendChild(d)});
+l.forEach(function(r){var li=document.createElement('li'),w=document.createElement('div'),sm=document.createElement('small'),sp=document.createElement('span');if(r.n&&r.s/r.n<.5)li.className='low';
+w.textContent=r.a;sm.textContent=new Date(r.t).toLocaleString('ms-MY',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});w.appendChild(sm);sp.textContent=r.s+' / '+r.n;li.appendChild(w);li.appendChild(sp);rl.appendChild(li)})}
+else{var li=document.createElement('li');li.className='empty';li.textContent='Belum ada aktiviti. Cuba Jom Main, Kuiz Seret dan Lepas atau Uji Minda.';rl.appendChild(li)}}
+document.getElementById('nmf').onsubmit=function(e){e.preventDefault();R.nama=document.getElementById('nmi').value.trim().slice(0,40);rsv();rrd()};
+document.getElementById('rc').onclick=function(){var b=this;if(!rArm){rArm=1;b.textContent='Tekan sekali lagi untuk padam';setTimeout(function(){rArm=0;b.textContent='Padam rekod'},3000);return}rArm=0;b.textContent='Padam rekod';R.log=[];rsv();rrd()};
+rrd();
+if(0){var L={
+"Tahun 1":"Kenal huruf, suku kata, perkataan mudah, dan penjodoh bilangan asas seperti seekor dan sebuah.",
+"Tahun 2":"Ayat mudah, kata nama dan kata kerja, ejaan perkataan harian, serta peribahasa pendek.",
+"Tahun 3":"Imbuhan asas, kata sifat, penjodoh bilangan yang lebih banyak dan karangan pendek.",
+"Tahun 4":"Simpulan bahasa, peribahasa dan maksudnya, tanda baca, serta pemahaman petikan.",
+"Tahun 5":"Imbuhan apitan, kata majmuk, bidalan dan perumpamaan, serta karangan berformat.",
+"Tahun 6":"Ulang kaji menyeluruh, tatabahasa lanjutan, penulisan UPSR dan latihan format peperiksaan."};
+var lv=document.getElementById('lv'),info=document.getElementById('lvlinfo');
+function pick(k,b){[].forEach.call(lv.children,function(x){x.setAttribute('aria-pressed',x===b)});info.textContent=k+": "+L[k]}
+Object.keys(L).forEach(function(k,i){var b=document.createElement('button');b.textContent=k;b.onclick=function(){pick(k,b)};lv.appendChild(b);if(!i)pick(k,b)})}
+
+var P=[["Bagai aur dengan tebing","Saling membantu dan bergantung antara satu sama lain.","Adik beradik itu bagai aur dengan tebing.","var(--yellow)"],
+["Berat sama dipikul, ringan sama dijinjing","Bekerjasama dalam susah dan senang.","Kami bergotong-royong, berat sama dipikul, ringan sama dijinjing.","var(--green)"],
+["Alang-alang menyelam, biar sampai ke dasar","Kalau membuat sesuatu, biar sampai selesai.","Siapkan projek itu, alang-alang menyelam, biar sampai ke dasar.","var(--blue)"],
+["Ada udang di sebalik batu","Ada niat tersembunyi di sebalik perbuatan seseorang.","Dia baik hati tiba-tiba, mesti ada udang di sebalik batu.","var(--coral)"]];
+var S=['<svg viewBox="0 0 200 120" role="img" aria-label="Buluh bersandar pada tebing sungai"><rect width="200" height="120" fill="#bfe3ff"/><path d="M0 85Q60 95 110 85L200 85L200 120L0 120Z" fill="#4aa3e8"/><g stroke="#2fa56b" stroke-width="7" stroke-linecap="round"><path d="M95 100L90 15"/><path d="M110 100L112 20"/><path d="M80 100L70 30"/></g><g stroke="#1f7a4d" stroke-width="2"><path d="M86 50h8M87 75h8M108 45h8M109 75h8M73 55h8"/></g><path d="M118 60Q150 50 200 55L200 120L118 120Q128 90 118 60Z" fill="#a0693a"/></svg>',
+'<svg viewBox="0 0 200 120" role="img" aria-label="Dua kanak-kanak memikul bakul bersama"><rect width="200" height="120" fill="#d9f3e4"/><rect y="100" width="200" height="20" fill="#7cc79a"/><g fill="#ffcf9e"><circle cx="45" cy="35" r="11"/><circle cx="155" cy="35" r="11"/></g><g stroke="#2f7de1" stroke-width="9" stroke-linecap="round"><path d="M45 48V80M155 48V80"/></g><g stroke="#1d2b3a" stroke-width="6" stroke-linecap="round"><path d="M45 80V100M155 80V100"/></g><path d="M25 58L175 58" stroke="#8a5a2b" stroke-width="5" stroke-linecap="round"/><path d="M100 58V72" stroke="#8a5a2b" stroke-width="3"/><rect x="80" y="72" width="40" height="28" rx="8" fill="#ff6b57"/></svg>',
+'<svg viewBox="0 0 200 120" role="img" aria-label="Penyelam menuju ke dasar laut"><rect width="200" height="120" fill="#7ec3f5"/><rect width="200" height="18" fill="#cfeaff"/><path d="M0 105Q50 95 100 105T200 100V120H0Z" fill="#e8c27a"/><g fill="#fff" opacity=".8"><circle cx="70" cy="40" r="5"/><circle cx="78" cy="25" r="3"/><circle cx="62" cy="55" r="3"/></g><circle cx="105" cy="55" r="9" fill="#ffcf9e"/><path d="M110 62L135 85M135 85L150 80M135 85L142 95M108 62L88 70" stroke="#ff6b57" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M155 108a18 14 0 0 1 36 0z" fill="#f2a6c0"/><circle cx="173" cy="100" r="5" fill="#fff"/></svg>',
+'<svg viewBox="0 0 200 120" role="img" aria-label="Udang mengintai di sebalik batu"><rect width="200" height="120" fill="#cfeaff"/><rect y="95" width="200" height="25" fill="#e8c27a"/><path d="M110 90Q125 50 160 55Q185 65 180 95Z" fill="#ff8a5c"/><circle cx="150" cy="62" r="4" fill="#fff"/><circle cx="151" cy="62" r="2" fill="#000"/><path d="M165 58Q185 40 195 45" stroke="#ff8a5c" stroke-width="3" fill="none"/><path d="M30 100Q35 40 90 38Q140 40 135 100Z" fill="#8c98a6"/><path d="M60 60Q75 52 90 58" stroke="#6b7785" stroke-width="3" fill="none"/></svg>'];
+var K=`Ada gula ada semut|Tempat yang ada kemewahan banyak dikunjungi orang.
+Ada ubi ada batas, ada budi ada balas|Kebaikan akan dibalas dengan kebaikan.
+Air tenang jangan disangka tiada buaya|Orang yang tenang mungkin berbahaya.
+Air dicencang tidak akan putus|Perselisihan adik-beradik tidak akan berpanjangan.
+Alah membeli, menang memakai|Barang yang mahal biasanya tahan lama.
+Anjing menyalak bukit takkan runtuh|Kritikan orang yang tidak berwibawa tidak menjejaskan orang yang betul.
+Bagai kacang lupakan kulit|Orang yang lupa asal-usul setelah berjaya.
+Bagai isi dengan kuku|Hubungan yang sangat erat.
+Bagai harimau menyembunyikan kuku|Orang pandai yang tidak menunjukkan kepandaiannya.
+Bagai pinang dibelah dua|Dua orang yang sangat serasi atau serupa.
+Bagai menatang minyak yang penuh|Menjaga sesuatu dengan sangat berhati-hati.
+Bagaimana acuan begitulah kuihnya|Anak mengikut perangai ibu bapa.
+Bapa borek anak rintik|Anak mewarisi sifat bapanya.
+Belakang parang pun jika diasah akan tajam|Orang yang rajin belajar akhirnya menjadi pandai.
+Berakit-rakit ke hulu, berenang-renang ke tepian|Bersusah dahulu, bersenang kemudian.
+Berani kerana benar, takut kerana salah|Orang yang benar tidak takut.
+Bersatu teguh, bercerai roboh|Bersatu kita kuat, berpecah kita lemah.
+Biar lambat asal selamat|Lebih baik perlahan asalkan selamat.
+Biduk lalu kiambang bertaut|Perselisihan yang cepat reda.
+Bukit sama didaki, lurah sama dituruni|Susah senang ditanggung bersama.
+Bulat air kerana pembetung, bulat manusia kerana muafakat|Persetujuan bersama membawa kekuatan.
+Bagai kaca jatuh ke batu|Hancur sama sekali.
+Cacing hendak menjadi naga|Orang kecil yang berlagak besar.
+Cakap siang pandang-pandang, cakap malam dengar-dengar|Berhati-hati ketika bercakap.
+Carik-carik bulu ayam, lama-lama bercantum juga|Saudara yang bergaduh akhirnya berbaik semula.
+Cubit paha kiri, paha kanan terasa juga|Menyakiti seorang ahli keluarga turut menyakitkan yang lain.
+Dalam laut boleh diduga, dalam hati siapa tahu|Hati manusia sukar diduga.
+Di mana ada kemahuan, di situ ada jalan|Kalau bersungguh-sungguh, pasti ada jalan.
+Di mana ada asap, di situ ada api|Setiap berita ada sebabnya.
+Duduk sama rendah, berdiri sama tinggi|Semua orang mempunyai taraf yang sama.
+Duri dalam daging|Orang yang menyusahkan dalam kalangan sendiri.
+Esa hilang, dua terbilang|Berusaha tanpa putus asa.
+Gajah di pelupuk mata tidak nampak, kuman di seberang laut nampak|Kesalahan sendiri tidak dilihat, kesalahan orang lain mudah dilihat.
+Genggam bara api, biar sampai jadi arang|Berusaha bersungguh-sungguh sehingga berjaya.
+Guru kencing berdiri, murid kencing berlari|Murid meniru perbuatan guru, jadi contohi yang baik.
+Habis madu sepah dibuang|Orang dilupakan selepas habis dimanfaatkan.
+Hancur badan dikandung tanah, budi baik dikenang jua|Jasa baik dikenang selama-lamanya.
+Harapkan pagar, pagar makan padi|Orang yang diharap menjaga malah merosakkan.
+Hati gajah sama dilapah, hati kuman sama dicecah|Berkongsi suka dan duka bersama.
+Hendak seribu daya, tak hendak seribu dalih|Kalau mahu, ada cara; kalau tidak mahu, ada alasan.
+Hujan emas di negeri orang, hujan batu di negeri sendiri, baik juga negeri sendiri|Tanah air sendiri paling baik.
+Ikan di laut, asam di darat, dalam belanga bertemu juga|Pasangan yang berjodoh akhirnya bertemu.
+Ikut hati mati, ikut rasa binasa|Menurut nafsu membawa kebinasaan.
+Jauh berjalan luas pengalaman|Banyak mengembara menambah pengalaman.
+Jika takut dilambung ombak, jangan berumah di tepi pantai|Kalau takut risiko, jangan buat kerja itu.
+Kalau tidak dipecahkan ruyung, manakan dapat sagunya|Tanpa usaha, tiada hasil.
+Kalau tiada angin, masakan pokok bergoyang|Setiap kejadian ada sebabnya.
+Kasih ibu sepanjang jalan, kasih anak sepanjang galah|Kasih ibu lebih besar daripada kasih anak.
+Ke mana tumpahnya kuah kalau tidak ke nasi|Sifat anak menurun daripada ibu bapa.
+Kera di hutan disusukan, anak di rumah mati kelaparan|Mengutamakan orang lain sehingga melupakan keluarga sendiri.
+Kerbau dicucuk hidung|Orang yang menurut sahaja tanpa berfikir.
+Lain padang lain belalang, lain lubuk lain ikannya|Setiap tempat ada adat yang berbeza.
+Lembu punya susu, sapi dapat nama|Seseorang berusaha, orang lain mendapat pujian.
+Malu bertanya sesat jalan|Kalau tidak bertanya, kita tidak akan tahu.
+Masuk kandang kambing mengembik, masuk kandang kerbau menguak|Mengikut adat tempat yang dikunjungi.
+Mati semut kerana manisan|Binasa kerana tamak.
+Melentur buluh biarlah dari rebungnya|Mendidik anak sejak kecil.
+Mulutmu harimaumu|Kata-kata yang tidak dijaga boleh membawa bencana.
+Musang berbulu ayam|Orang jahat yang berpura-pura baik.
+Orang berbudi kita berbahasa, orang memberi kita merasa|Balaslah kebaikan orang dengan kebaikan.
+Pelanduk dua serupa|Dua orang yang sangat serupa.
+Pucuk dicita ulam mendatang|Mendapat sesuatu yang memang diingini.
+Rajin pangkal pandai|Rajin belajar menjadikan kita pandai.
+Rambut sama hitam, hati lain-lain|Setiap orang mempunyai fikiran yang berbeza.
+Rezeki jangan ditolak, musuh jangan dicari|Terima kebaikan, elakkan permusuhan.
+Sambil menyelam minum air|Membuat dua kerja pada satu masa.
+Sebab nila setitik, rosak susu sebelanga|Kesalahan kecil merosakkan nama baik.
+Sedangkan lidah lagi tergigit, inikan pula suami isteri|Pertengkaran kecil dalam rumah tangga perkara biasa.
+Sedikit-sedikit, lama-lama menjadi bukit|Yang sedikit jika dikumpul menjadi banyak.
+Sehari selembar benang, lama-lama menjadi kain|Kerja kecil yang berterusan akhirnya siap.
+Sepandai-pandai tupai melompat, akhirnya jatuh ke tanah juga|Orang pandai pun pernah melakukan kesilapan.
+Seperti anjing berebut tulang|Berebut sesuatu dengan sengit.
+Seperti api dengan air|Dua orang yang sentiasa bertentangan.
+Seperti cacing kepanasan|Gelisah tidak tentu arah.
+Seperti ikan dengan air|Hubungan yang tidak dapat dipisahkan.
+Seperti katak di bawah tempurung|Orang yang pengetahuannya sempit.
+Seperti kera mendapat bunga|Mendapat sesuatu tetapi tidak tahu menghargainya.
+Seperti kucing dengan anjing|Sentiasa bergaduh.
+Seperti lipas kudung|Bergerak cemas tanpa arah tujuan.
+Seperti pungguk rindukan bulan|Mengharapkan sesuatu yang mustahil.
+Seperti rusa masuk kampung|Terpinga-pinga di tempat yang baharu.
+Seperti telur di hujung tanduk|Berada dalam keadaan yang sangat bahaya.
+Seperti tikus jatuh ke beras|Orang yang tiba-tiba mendapat kesenangan.
+Seperti enau dalam belukar, melepaskan pucuk masing-masing|Setiap orang menjaga kepentingan sendiri.
+Sesal dahulu pendapatan, sesal kemudian tiada gunanya|Fikir dahulu sebelum bertindak.
+Sirih pulang ke gagang, pinang pulang ke tampuk|Kembali kepada keluarga atau asal-usul.
+Sudah jatuh ditimpa tangga|Ditimpa kemalangan bertubi-tubi.
+Tak ada rotan, akar pun berguna|Jika tiada yang terbaik, yang ada pun boleh digunakan.
+Tak lari gunung dikejar|Perkara tidak akan hilang jika ditangguhkan.
+Tangan mencencang, bahu memikul|Orang yang berbuat menanggung akibatnya.
+Telunjuk lurus, kelingking berkait|Berpura-pura jujur tetapi sebenarnya menipu.
+Terlajak perahu boleh diundur, terlajak kata buruk padahnya|Kata yang terlanjur sukar ditarik balik.
+Tikus membaiki labu|Orang yang cuba membaiki tetapi akhirnya merosakkan.
+Tong kosong nyaring bunyinya|Orang yang kurang ilmu banyak bercakap.
+Umpama api dalam sekam|Permusuhan yang tersembunyi.
+Untung sabut timbul, untung batu tenggelam|Nasib setiap orang berbeza.
+Walau setinggi mana terbang bangau, akhirnya hinggap di belakang kerbau juga|Orang yang berjaya akan kembali kepada asalnya.
+Yang bulat tak datang bergolek, yang pipih tak datang melayang|Segala sesuatu perlu usaha.
+Yang dikejar tak dapat, yang dikendong berciciran|Mengejar yang lain sehingga kehilangan yang ada.
+Berat mata memandang, berat lagi bahu memikul|Orang yang menanggung susah lebih merasainya.`.split('\n').map(function(l){return l.split('|')}).sort(function(a,b){return a[0].localeCompare(b[0],'ms')});
+var kl=document.getElementById('kl'),kc=document.getElementById('kc'),ks=document.getElementById('ks'),ka=document.getElementById('ka'),kh='';
+function kr(){var q=ks.value.trim().toLowerCase(),n=0;kl.innerHTML='';
+K.forEach(function(p){if(kh&&p[0][0].toUpperCase()!==kh)return;if(q&&(p[0]+' '+p[1]).toLowerCase().indexOf(q)<0)return;n++;var d=document.createElement('details'),s=document.createElement('summary'),t=document.createElement('p');s.textContent=p[0];t.textContent=p[1];d.appendChild(s);d.appendChild(t);kl.appendChild(d)});
+kc.textContent=n?n+' peribahasa':'Tiada peribahasa dijumpai. Cuba perkataan lain.'}
+['Semua'].concat(K.map(function(p){return p[0][0].toUpperCase()}).filter(function(l,i,a){return a.indexOf(l)===i})).forEach(function(l){var b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',l==='Semua');b.onclick=function(){kh=l==='Semua'?'':l;[].forEach.call(ka.children,function(x){x.setAttribute('aria-pressed',x===b)});kr()};ka.appendChild(b)});
+ks.oninput=kr;kr();
+function kam(raw,p){var D=raw.split('\n').map(function(l){return l.split('|')}).sort(function(a,b){return a[0].localeCompare(b[0],'ms')});
+var L=document.getElementById(p+'l'),C=document.getElementById(p+'c'),S=document.getElementById(p+'s'),A=document.getElementById(p+'a'),h='';
+function r(){var q=S.value.trim().toLowerCase(),n=0;L.innerHTML='';
+D.forEach(function(e){if(h&&e[0][0].toUpperCase()!==h)return;if(q&&(e[0]+' '+e[1]).toLowerCase().indexOf(q)<0)return;n++;var d=document.createElement('details'),s=document.createElement('summary'),t=document.createElement('p');s.textContent=e[0];t.textContent=e[1];d.appendChild(s);d.appendChild(t);L.appendChild(d)});
+C.textContent=n?n+' simpulan bahasa':'Tiada yang dijumpai. Cuba perkataan lain.'}
+['Semua'].concat(D.map(function(e){return e[0][0].toUpperCase()}).filter(function(l,i,a){return a.indexOf(l)===i})).forEach(function(l){var b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',l==='Semua');b.onclick=function(){h=l==='Semua'?'':l;[].forEach.call(A.children,function(x){x.setAttribute('aria-pressed',x===b)});r()};A.appendChild(b)});
+S.oninput=r;r()}
+kam(`angkat kaki|Pergi atau lari dari sesuatu tempat.
+angkat tangan|Menyerah kalah atau tidak sanggup lagi.
+anak emas|Orang yang paling disayangi.
+anak buah|Pengikut atau orang bawahan.
+batu api|Orang yang suka menghasut.
+berat hati|Tidak rela atau keberatan.
+berat mulut|Pendiam, tidak suka bercakap.
+berat tangan|Malas bekerja.
+besar hati|Berasa bangga atau gembira.
+besar kepala|Sombong.
+besar mulut|Suka bercakap besar atau menyombong.
+buah fikiran|Pendapat atau idea.
+buah hati|Orang yang paling disayangi.
+buah mulut|Perkara yang selalu diperkatakan orang.
+buah tangan|Hadiah yang dibawa ketika berkunjung.
+bulan madu|Masa selepas perkahwinan.
+bunga bibir|Perkara yang sering disebut orang.
+cakar ayam|Tulisan yang tidak kemas.
+campur tangan|Masuk dalam urusan orang lain.
+cuci mata|Berjalan-jalan melihat perkara yang menarik.
+darah daging|Anak atau keturunan sendiri.
+darah muda|Orang muda yang bersemangat dan cepat marah.
+duduk di atas pagar|Tidak memihak kepada mana-mana pihak.
+gulung tikar|Muflis atau berhenti berniaga.
+hati batu|Keras hati dan tidak mudah kasihan.
+hati busuk|Berniat jahat.
+hati emas|Baik hati.
+hati kecil|Perasaan yang paling dalam di hati.
+hidung tinggi|Sombong.
+ikat perut|Menahan lapar atau berjimat.
+kaki bangku|Orang yang tidak pandai bersukan.
+kaki botol|Orang yang kuat minum arak.
+kaki ayam|Tidak memakai kasut.
+kaki lima|Ruang berjalan di hadapan kedai.
+kaki tangan|Orang suruhan.
+kepala angin|Orang yang tidak tetap pendirian.
+kepala batu|Degil.
+keras hati|Degil dan tidak mahu mengalah.
+keras kepala|Degil.
+kecil hati|Berasa sedih atau terkilan.
+lapang dada|Berasa tenang dan sabar.
+langkah kanan|Nasib baik.
+lidah bercabang|Tidak boleh dipercayai kata-katanya.
+makan angin|Berjalan-jalan atau bersiar-siar.
+makan hati|Berasa sedih dan terkilan.
+makan garam|Berpengalaman.
+makan suap|Menerima rasuah.
+mata duitan|Tamak akan wang.
+mata keranjang|Suka memandang perempuan.
+mata pencarian|Pekerjaan untuk mencari rezeki.
+mata-mata|Polis.
+mulut manis|Pandai bercakap dengan manis.
+mulut murai|Banyak bercakap.
+murah hati|Pemurah.
+murah rezeki|Mudah mendapat rezeki.
+naik angin|Marah.
+naik darah|Marah.
+naik minyak|Marah.
+orang tengah|Perantara antara dua pihak.
+otak udang|Bodoh.
+panas baran|Mudah marah.
+panas hati|Marah.
+panjang akal|Pandai mencari jalan keluar.
+panjang lidah|Suka bercakap dan menyebarkan cerita.
+panjang tangan|Suka mencuri.
+patah hati|Sedih kerana kecewa.
+patah semangat|Hilang semangat.
+pecah rahsia|Rahsia yang terbongkar.
+putih mata|Kecewa kerana harapan tidak kesampaian.
+ringan tulang|Rajin membantu.
+rumah tangga|Keluarga.
+sakit hati|Berasa marah atau terkilan.
+senang hati|Berasa gembira dan tenang.
+senjata makan tuan|Perbuatan yang memudaratkan diri sendiri.
+tajam akal|Cerdik.
+tangan kanan|Pembantu yang paling dipercayai.
+tangan terbuka|Pemurah dan sedia menerima.
+tangkai jering|Kedekut.
+tebal muka|Tidak tahu malu.
+tebal telinga|Tidak mengendahkan teguran.
+telinga nipis|Mudah tersinggung apabila ditegur.
+tinggi hati|Sombong.
+tidur mati|Tidur nyenyak.
+tarik muka|Menunjukkan wajah masam.
+cahaya mata|Anak.
+gelap mata|Hilang pertimbangan kerana marah atau tamak.
+gigit jari|Kecewa.
+habis akal|Tiada jalan lagi.
+hilang akal|Tidak tahu cara menyelesaikan masalah.
+hulur tangan|Membantu.
+jatuh hati|Mula jatuh cinta.
+kuat hati|Berani dan tabah.
+kurang ajar|Biadab.
+lembut hati|Mudah berasa kasihan.
+lepas tangan|Tidak mahu bertanggungjawab.
+lintah darat|Orang yang memberi pinjam wang dengan faedah tinggi.
+muka dua|Orang yang tidak jujur.
+pasang telinga|Mendengar dengan teliti.
+serba salah|Tidak tahu mahu berbuat apa.
+tikam belakang|Mengkhianati orang yang mempercayai kita.`,'s');
+var fl=document.getElementById('fl');
+P.forEach(function(p,x){var b=document.createElement('button');b.className='flip';b.style.setProperty('--c',p[3]);
+var f=function(){return '<div class="pic">'+S[x]+'</div><b>'+p[0]+'</b>'};b.innerHTML=f()+'<em>Klik untuk lihat maksud</em>';var o=false;
+b.onclick=function(){o=!o;b.innerHTML=o?'<div class="pic">'+S[x]+'</div><b>Maksud</b>'+p[1]+'<em>Contoh: '+p[2]+'</em>':f()+'<em>Klik untuk lihat maksud</em>'};fl.appendChild(b)});
+
+var D={
+"Penjodoh Bilangan":[["Dua ___ gajah","ekor","buah","batang"],["Tiga ___ pensil","batang","helai","ekor"],["Lima ___ kertas","helai","biji","orang"],["Dua ___ rumah","buah","ekor","kuntum"],["Tiga ___ bunga","kuntum","helai","biji"],["Empat ___ epal","biji","ekor","batang"],["Lima ___ murid","orang","ekor","buah"],["Dua ___ kasut","pasang","helai","biji"],["Dua ___ pokok","batang","ekor","helai"],["Tiga ___ ikan","ekor","batang","biji"]],
+"Peribahasa":[["Bagai aur dengan ___","tebing","sungai","gunung"],["Berat sama dipikul, ringan sama ___","dijinjing","dimakan","dibawa"],["Alang-alang menyelam, biar sampai ke ___","dasar","tepi","atas"],["Ada udang di sebalik ___","batu","pokok","bakul"],["Sediakan payung sebelum ___","hujan","panas","pergi"],["Hendak seribu daya, tak hendak seribu ___","dalih","upaya","cara"],["Bulat air kerana pembetung, bulat manusia kerana ___","muafakat","pandai","wang"],["Di mana bumi dipijak, di situ langit ___","dijunjung","dilihat","dibina"],["Seperti kera mendapat ___","bunga","emas","buah"],["Rumah siap, pahat ___","berbunyi","patah","jatuh"]],
+"Simpulan Bahasa":[["Suka mencuri: ___","panjang tangan","besar kepala","kaki bangku"],["Sombong: ___","besar kepala","ringan tulang","buah hati"],["Rajin membantu: ___","ringan tulang","berat mulut","kepala batu"],["Degil: ___","kepala batu","patah hati","tangan terbuka"],["Kekasih atau orang tersayang: ___","buah hati","kaki ayam","naik angin"],["Tidak memakai kasut: ___","kaki ayam","kaki bangku","kaki lima"],["Pemurah: ___","murah hati","berat tangan","panas hati"],["Berasa marah: ___","naik angin","cuci mata","buah tangan"],["Pergi dari sesuatu tempat: ___","angkat kaki","gulung tikar","tarik muka"],["Sedih kerana kecewa: ___","patah hati","panjang akal","tebal muka"]],
+"Imbuhan":[["Adik sedang ___ (baca) buku","membaca","berbaca","pebaca"],["Murid-murid ___ (lari) di padang","berlari","melari","larian"],["Ibu ___ (masak) nasi","memasak","bermasak","masakan"],["Ayah membeli ___ (makan) untuk kami","makanan","memakan","bermakan"],["Mereka ___ (main) bola","bermain","memain","mainan"],["Dia ___ (tulis) surat","menulis","bertulis","penulis"],["Orang yang menjual dipanggil ___ (jual)","penjual","berjual","menjual"],["Saya suka ___ (ajar) Bahasa Melayu","pelajaran","belajaran","mengajar"],["Dia ___ (cuci) pinggan","mencuci","bercuci","cucian"],["Abang ___ (tolong) ibu","menolong","bertolong","tolongan"]],
+"Kata Nama dan Kerja":[["Perkataan 'meja' ialah kata ___","nama","kerja","sifat"],["Perkataan 'berlari' ialah kata ___","kerja","nama","sifat"],["Perkataan 'cantik' ialah kata ___","sifat","nama","kerja"],["'Kuala Lumpur' ialah kata nama ___","khas","am","diri"],["'Buku' ialah kata nama ___","am","khas","sifat"],["'Dia' ialah kata ___","ganti nama","kerja","sifat"],["Ali ___ nasi di dapur. (pilih kata kerja)","makan","meja","besar"],["___ itu sangat besar. (pilih kata nama)","Gajah","Makan","Cantik"],["Bunga itu sangat ___. (pilih kata sifat)","harum","menyiram","kebun"],["Mereka ___ di sekolah. (pilih kata kerja)","belajar","pintar","guru"]]};
+var SB=[`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#fff3c4"/><rect y="100" width="200" height="20" fill="#e0b56a"/><circle cx="35" cy="40" r="14" fill="#ffcf9e"/><rect x="22" y="54" width="26" height="40" rx="8" fill="#2f7de1"/><path d="M45 62L150 70" stroke="#ffcf9e" stroke-width="8" stroke-linecap="round"/><circle cx="153" cy="70" r="7" fill="#ffcf9e"/><rect x="150" y="76" width="34" height="26" rx="6" fill="#bfe3ff" stroke="#2f7de1" stroke-width="3"/><circle cx="162" cy="92" r="5" fill="#a0693a"/><circle cx="174" cy="94" r="5" fill="#a0693a"/><rect x="22" y="94" width="8" height="8" fill="#1d2b3a"/><rect x="40" y="94" width="8" height="8" fill="#1d2b3a"/></svg>`,
+`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#d9f3e4"/><rect y="100" width="200" height="20" fill="#7cc79a"/><circle cx="100" cy="52" r="14" fill="#ffcf9e"/><rect x="86" y="66" width="28" height="34" rx="8" fill="#ff6b57"/><path d="M88 70L74 40M112 70L126 40" stroke="#ffcf9e" stroke-width="7" stroke-linecap="round"/><rect x="66" y="12" width="68" height="28" rx="4" fill="#c98b4a" stroke="#8a5a2b" stroke-width="3"/><path d="M100 12V40" stroke="#8a5a2b" stroke-width="3"/><path d="M94 54h4M104 54h4" stroke="#1d2b3a" stroke-width="2"/><path d="M95 60Q100 65 105 60" stroke="#1d2b3a" stroke-width="2" fill="none"/><g fill="#ffc933"><circle cx="48" cy="30" r="4"/><circle cx="156" cy="26" r="4"/><circle cx="165" cy="52" r="3"/></g></svg>`,
+`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#e5e9ff"/><rect y="100" width="200" height="20" fill="#b9c2e8"/><path d="M70 62Q68 18 100 16Q134 18 130 62Z" fill="#8c98a6"/><path d="M82 40h12M108 40h12" stroke="#1d2b3a" stroke-width="3"/><path d="M90 54Q100 48 110 54" stroke="#1d2b3a" stroke-width="3" fill="none"/><rect x="82" y="62" width="36" height="38" rx="8" fill="#2fa56b"/><path d="M84 74L116 82M116 74L84 82" stroke="#ffcf9e" stroke-width="7" stroke-linecap="round"/></svg>`,
+`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#ffe0dc"/><rect y="100" width="200" height="20" fill="#f4b3aa"/><circle cx="100" cy="62" r="30" fill="#ff6b57"/><path d="M82 52L96 58M118 52L104 58" stroke="#1d2b3a" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="64" r="3" fill="#1d2b3a"/><circle cx="110" cy="64" r="3" fill="#1d2b3a"/><path d="M90 80Q100 72 110 80" stroke="#1d2b3a" stroke-width="3" fill="none"/><g fill="#fff" opacity=".9"><circle cx="62" cy="40" r="9"/><circle cx="52" cy="26" r="6"/><circle cx="138" cy="40" r="9"/><circle cx="148" cy="26" r="6"/></g></svg>`,
+`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#ffe3ee"/><path d="M100 105C38 66 56 14 100 42C144 14 162 66 100 105Z" fill="#ff6b57"/><circle cx="86" cy="58" r="4" fill="#fff"/><circle cx="114" cy="58" r="4" fill="#fff"/><path d="M88 72Q100 82 112 72" stroke="#fff" stroke-width="3" fill="none"/><g fill="#ff9db8"><path d="M32 40c-10-6-6-16 0-12 6-4 10 6 0 12z"/><path d="M168 30c-10-6-6-16 0-12 6-4 10 6 0 12z"/></g></svg>`,
+`<svg viewBox="0 0 200 120"><rect width="200" height="120" fill="#cfeaff"/><rect y="100" width="200" height="20" fill="#e8c27a"/><rect x="14" y="20" width="50" height="80" fill="#a0693a"/><rect x="22" y="28" width="34" height="72" fill="#f6e2b8"/><circle cx="110" cy="38" r="12" fill="#ffcf9e"/><rect x="98" y="50" width="24" height="30" rx="7" fill="#2fa56b"/><path d="M104 80L96 100M116 80L136 72" stroke="#1d2b3a" stroke-width="7" stroke-linecap="round"/><path d="M122 58L140 66M98 58L88 70" stroke="#ffcf9e" stroke-width="6" stroke-linecap="round"/><path d="M150 50h24M156 62h24" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/></svg>`];
+[["panjang tangan","Suka mencuri.","Dia dihukum kerana panjang tangan."],["ringan tulang","Rajin membantu.","Abang ringan tulang membantu ibu."],["kepala batu","Degil dan tidak mahu mendengar nasihat.","Adik kepala batu, tidak mahu makan sayur."],["naik angin","Menjadi marah.","Cikgu naik angin apabila murid bising."],["buah hati","Orang yang paling disayangi.","Anak ialah buah hati ibu bapa."],["angkat kaki","Pergi dari sesuatu tempat.","Selepas makan, dia terus angkat kaki."]].forEach(function(p,x){var b=document.createElement('button');b.className='flip';b.style.setProperty('--c',['var(--yellow)','var(--green)','var(--blue)','var(--coral)'][x%4]);var o=false,pc='<div class="pic" role="img" aria-label="Gambar: '+p[0]+'">'+SB[x]+'</div>',f=pc+'<b>'+p[0]+'</b><em>Klik untuk lihat maksud</em>';b.innerHTML=f;b.onclick=function(){o=!o;b.innerHTML=o?pc+'<b>Maksud</b>'+p[1]+'<em>Contoh: '+p[2]+'</em>':f};document.getElementById('sbf').appendChild(b)});
+(function(){var m={'Simpulan Bahasa':'#simpulan','Kata Nama dan Kata Kerja':'#kata','Imbuhan':'#imbuhan'};document.querySelectorAll('.card').forEach(function(a){var h=a.querySelector('h3').textContent;if(m[h])a.setAttribute('href',m[h])})})();
+(function(){
+var cv=document.getElementById('gc'),c=cv.getContext('2d'),W=720,G=300,tp,Q,qi,sc,lv,st='idle',bl=[],P={x:40,y:264,w:26,h:36,vx:0,vy:0,on:true},K={},lk=1,q,pol=.9,tr=[],TX=[40,100,160,220,280,340,400,460,520,580,640,700];
+var gq=document.getElementById('gq'),gf=document.getElementById('gf'),gs=document.getElementById('gs'),gt=document.getElementById('gt');
+Object.keys(D).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){tp=k;[].forEach.call(gt.children,function(z){z.setAttribute('aria-pressed',z===b)});Q=D[k];qi=0;sc=0;lv=3;pol=.9;tr=[];st='play';nq()};gt.appendChild(b)});
+function hud(){gs.textContent='Markah: '+sc+' \u00b7 Nyawa: '+'\u2764'.repeat(Math.max(lv,0))+' \u00b7 Soalan '+(qi+1)+' / '+Q.length+' \u00b7 Udara bersih: '+Math.round((1-pol)*100)+'%'}
+function nq(){lk=0;gf.textContent='';P.x=40;P.y=264;P.vx=P.vy=0;q=Q[qi];gq.innerHTML=q[0].replace('___','<u>&nbsp;?&nbsp;</u>');hud();
+c.font='800 18px "Baloo 2",sans-serif';var o=q.slice(1).sort(function(){return Math.random()-.5}),cx=[120,360,600];
+bl=o.map(function(t,i){var w=Math.max(96,c.measureText(t).width+28);return{t:t,w:w,x:cx[i]-w/2,y:[150,175,200][Math.floor(Math.random()*3)],c:'#ffc933'}})}
+function pick(b){lk=1;var ok=b.t===q[1];if(ok){sc++;pol=Math.max(0,pol-.09);tr.push({x:TX[(sc-1)%12],t:Date.now()})}else{lv--;pol=Math.min(1,pol+.08)}bl.forEach(function(z){if(z.t===q[1])z.c='#2fa56b'});if(!ok)b.c='#ff6b57';P.vy=3;
+gf.textContent=ok?'Betul! Tahniah.':'Belum tepat. Jawapan: '+q[1];hud();
+setTimeout(function(){if(lv<=0||qi>=Q.length-1){st='end';lk=1;gq.textContent='Tamat! Markah anda: '+sc+' / '+Q.length;rek('Selamatkan Bandar ('+tp+')',sc,Q.length);gf.textContent=pol<.2?'Hebat! Bandar sudah bersih dan hijau. Pilih topik untuk main lagi.':'Bandar masih berasap. Pilih topik dan cuba lagi untuk menyelamatkannya.'}else{qi++;nq()}},1300)}
+function up(){P.vx=(K.r?4:0)-(K.l?4:0);if(K.j&&P.on){P.vy=-12.5;P.on=false}P.vy+=0.65;P.x+=P.vx;P.y+=P.vy;if(P.y>=G-P.h){P.y=G-P.h;P.vy=0;P.on=true}P.x=Math.max(0,Math.min(W-P.w,P.x));
+if(st==='play'&&!lk)bl.forEach(function(b){if(!lk&&P.x<b.x+b.w&&P.x+P.w>b.x&&P.y<b.y+44&&P.y+P.h>b.y)pick(b)})}
+function mx(a,b,t){return Math.round(a+(b-a)*t)}
+function scene(){var t=Date.now(),k=1-pol;c.fillStyle='rgb('+mx(150,143,k)+','+mx(155,208,k)+','+mx(160,255,k)+')';c.fillRect(0,0,W,360);
+if(k>.4){c.fillStyle='rgba(255,214,51,'+(k-.4)+')';c.beginPath();c.arc(650,60,34,0,7);c.fill()}
+[[20,70,110],[100,55,150],[165,65,90],[240,80,130],[330,55,100],[390,70,160],[470,60,120],[540,80,140],[630,70,100]].forEach(function(b){c.fillStyle='rgb('+mx(95,88,k)+','+mx(100,150,k)+','+mx(108,170,k)+')';c.fillRect(b[0],G-b[2],b[1],b[2]);c.fillStyle='rgba(255,230,120,.8)';for(var y=G-b[2]+12;y<G-14;y+=26)for(var x=b[0]+10;x<b[0]+b[1]-10;x+=20)c.fillRect(x,y,8,12)});
+[[125,150],[420,160]].forEach(function(s,j){for(var i=0;i<6;i++){var p=(t/25+i*28+j*50)%170;c.fillStyle='rgba(60,60,65,'+(pol*.6*(1-p/170))+')';c.beginPath();c.arc(s[0]+Math.sin(p/20+j)*8,G-s[1]-p,12+p/8,0,7);c.fill()}});
+if(k>.6){c.strokeStyle='#1d2b3a';c.lineWidth=2;for(var i=0;i<3;i++){var bx=(t/30+i*90)%W,by=70+i*18+Math.sin(t/200+i)*5;c.beginPath();c.moveTo(bx-8,by);c.lineTo(bx,by+5);c.lineTo(bx+8,by);c.stroke()}}}
+function trees(){tr.forEach(function(r){var s=Math.min(1,(Date.now()-r.t)/1200),h=46*s;c.fillStyle='#7a4a1c';c.fillRect(r.x-4,G-h,8,h);c.fillStyle='#2fa56b';c.beginPath();c.arc(r.x,G-h-8*s,6+16*s,0,7);c.fill();c.fillStyle='#43c27f';c.beginPath();c.arc(r.x-6*s,G-h-12*s,3+8*s,0,7);c.fill()})}
+function smog(){c.fillStyle='rgba(90,85,80,'+(pol*.4)+')';c.fillRect(0,0,W,G)}
+function dr(){scene();
+c.fillStyle='#b5651d';c.fillRect(0,G,W,60);c.fillStyle='#3fae5a';c.fillRect(0,G,W,10);c.strokeStyle='#8a4a12';for(var i=0;i<W;i+=48){c.strokeRect(i,G+10,48,25);c.strokeRect(i+24,G+35,48,25)}trees();smog();
+c.font='800 18px "Baloo 2",sans-serif';c.textAlign='center';c.textBaseline='middle';
+bl.forEach(function(b){c.fillStyle=b.c;c.fillRect(b.x,b.y,b.w,44);c.strokeStyle='#8a5a00';c.lineWidth=3;c.strokeRect(b.x,b.y,b.w,44);c.fillStyle=b.c==='#ffc933'?'#1d2b3a':'#fff';c.fillText(b.t,b.x+b.w/2,b.y+23)});
+c.fillStyle='#2f7de1';c.fillRect(P.x,P.y+16,P.w,20);c.fillStyle='#ffcf9e';c.fillRect(P.x+2,P.y+4,P.w-4,14);c.fillStyle='#e03a2f';c.fillRect(P.x,P.y,P.w,8);c.fillRect(P.x+(K.l?0:P.w-8),P.y+6,8,4);c.fillStyle='#1d2b3a';c.fillRect(P.x+(K.l?7:15),P.y+9,3,4);
+if(st==='idle'){c.fillStyle='rgba(0,0,0,.4)';c.fillRect(0,0,W,360);c.fillStyle='#fff';c.font='800 30px "Baloo 2",sans-serif';c.fillText('Pilih topik untuk mula',W/2,170)}}
+function lp(){if(st!=='idle')up();dr();requestAnimationFrame(lp)}lp();
+var km={ArrowLeft:'l',a:'l',ArrowRight:'r',d:'r',ArrowUp:'j',w:'j',' ':'j'};
+window.addEventListener('keydown',function(e){var k=km[e.key];if(k&&st==='play'&&e.target.tagName!=='INPUT'){K[k]=1;e.preventDefault()}});
+window.addEventListener('keyup',function(e){var k=km[e.key];if(k)K[k]=0});
+[].forEach.call(document.querySelectorAll('#gp button'),function(b){var k=b.dataset.k;b.addEventListener('pointerdown',function(e){e.preventDefault();K[k]=1});['pointerup','pointerleave','pointercancel'].forEach(function(n){b.addEventListener(n,function(){K[k]=0})})});
+})();
+(function(){
+var T={
+"Penjodoh Bilangan":{b:["ekor","buah","batang"],i:[["gajah",0],["kucing",0],["ikan",0],["rumah",1],["kereta",1],["meja",1],["pensil",2],["pokok",2],["pen",2],["lilin",2]]},
+"Kata Nama, Kerja, Sifat":{b:["Kata nama","Kata kerja","Kata sifat"],i:[["meja",0],["guru",0],["sekolah",0],["makan",1],["berlari",1],["menulis",1],["cantik",2],["tinggi",2],["rajin",2],["besar",2]]},
+"Imbuhan":{b:["me-","ber-","pe-"],i:[["membaca",0],["memasak",0],["menulis",0],["mencuci",0],["berlari",1],["bermain",1],["bernyanyi",1],["berjalan",1],["penjual",2],["pelari",2]]},
+"Peribahasa":{b:["Bekerjasama","Rajin berusaha","Berhati-hati"],i:[["Bersatu teguh, bercerai roboh",0],["Berat sama dipikul, ringan sama dijinjing",0],["Bagai aur dengan tebing",0],["Sehari selembar benang, lama-lama menjadi kain",1],["Genggam bara api, biar sampai jadi arang",1],["Rajin pangkal pandai",1],["Alang-alang menyelam, biar sampai ke dasar",1],["Mulutmu harimaumu",2],["Sediakan payung sebelum hujan",2],["Air tenang jangan disangka tiada buaya",2]]},
+"Simpulan Bahasa":{b:["Sifat baik","Sifat buruk","Perasaan"],i:[["ringan tulang",0],["murah hati",0],["hati emas",0],["kepala batu",1],["besar kepala",1],["panjang tangan",1],["patah hati",2],["naik angin",2],["sakit hati",2],["gigit jari",2]]}};
+var dt=document.getElementById('dt'),db=document.getElementById('db'),tr=document.getElementById('dtr'),ds=document.getElementById('ds'),df=document.getElementById('df'),dn=document.getElementById('dn'),cur,bins,sel,pl,mis,tab,tabb;
+function sh(a){return a.slice().sort(function(){return Math.random()-.5})}
+function st(){ds.textContent='Betul: '+pl+' / '+cur.i.length+' \u00b7 Silap: '+mis}
+function sl(c){if(sel)sel.classList.remove('sel');if(sel===c){sel=null;return}sel=c;c.classList.add('sel')}
+function put(c,b){c.classList.remove('sel');sel=null;var n=cur.i.length;
+if(cur.i[+c.dataset.i][1]===b){c.classList.add('ok');c.disabled=true;bins[b].appendChild(c);pl++;df.textContent='Betul!'}
+else{mis++;c.classList.add('no');setTimeout(function(){c.classList.remove('no')},600);df.textContent='Belum tepat. Cuba kotak lain.'}
+st();if(pl===n){var s=Math.max(0,n-mis);df.textContent='Tamat! Markah anda: '+s+' / '+n+'. '+(s>=8?'Hebat!':'Bagus usaha anda, cuba lagi.');rek('Seret dan Lepas ('+tab+')',s,n);dn.hidden=false}}
+function at(x,y){var r=-1;bins.forEach(function(b,i){var q=b.getBoundingClientRect();if(x>=q.left&&x<=q.right&&y>=q.top&&y<=q.bottom)r=i});return r}
+function down(e,c){if(c.disabled||e.button>0)return;e.preventDefault();var r=c.getBoundingClientRect(),dx=e.clientX-r.left,dy=e.clientY-r.top,sx=e.clientX,sy=e.clientY,mv=false;
+function m(ev){if(!mv&&Math.abs(ev.clientX-sx)+Math.abs(ev.clientY-sy)<6)return;if(!mv){mv=true;c.style.width=r.width+'px';c.classList.add('drag')}c.style.left=(ev.clientX-dx)+'px';c.style.top=(ev.clientY-dy)+'px';var h=at(ev.clientX,ev.clientY);bins.forEach(function(b,i){b.classList.toggle('hot',i===h)})}
+function u(ev){window.removeEventListener('pointermove',m);window.removeEventListener('pointerup',u);window.removeEventListener('pointercancel',u);bins.forEach(function(b){b.classList.remove('hot')});
+if(mv){c.classList.remove('drag');c.style.width=c.style.left=c.style.top='';var b=at(ev.clientX,ev.clientY);if(b>=0)put(c,b)}else sl(c)}
+window.addEventListener('pointermove',m);window.addEventListener('pointerup',u);window.addEventListener('pointercancel',u)}
+function go(k,btn){tab=k;tabb=btn;cur=T[k];pl=0;mis=0;sel=null;df.textContent='';dn.hidden=true;
+[].forEach.call(dt.children,function(x){x.setAttribute('aria-pressed',x===btn)});tr.innerHTML='';db.innerHTML='';
+bins=cur.b.map(function(n,i){var d=document.createElement('div'),h=document.createElement('h4');d.className='bin';h.textContent=n;d.appendChild(h);d.onclick=function(){if(sel)put(sel,i)};db.appendChild(d);return d});
+sh(cur.i.map(function(e,i){return i})).forEach(function(i){var c=document.createElement('button');c.className='chip';c.textContent=cur.i[i][0];c.dataset.i=i;
+c.addEventListener('pointerdown',function(e){down(e,c)});c.onclick=function(e){if(e.detail===0)sl(c)};tr.appendChild(c)});st()}
+dn.onclick=function(){go(tab,tabb)};
+Object.keys(T).forEach(function(k,j){var b=document.createElement('button');b.textContent=k;b.onclick=function(){go(k,b)};dt.appendChild(b);if(!j)go(k,b)});
+})();
+(function(){
+var P=["Pada hari Ahad, murid-murid Tahun 5 berkumpul di taman untuk bergotong-royong. Cikgu Aminah membawa tiga {0} pokok bunga untuk ditanam. Di tepi kolam, kami ternampak dua {1} itik sedang berenang.",
+"Kami mula bekerja. Rina {2} dedaun kering, manakala murid lain {3} sampah ke dalam tong. Hafiz memang {4}, dia membantu tanpa disuruh. Adik Amir pula {5}, dia tidak mahu mendengar nasihat. Cikgu hampir {6} apabila melihat sampah berselerak.",
+"Cikgu mengingatkan kami supaya menjaga kata-kata kerana {7}. Kami juga bekerja bersama-sama kerana {8}. Walaupun kerja itu kecil, kami tahu {9}.",
+"Ibu membawa {10} untuk kami minum dan memberi setiap murid {11} tuala kecil. Taman itu kelihatan {12} selepas dibersihkan. Selepas itu, murid-murid {13} di padang dengan gembira."];
+var A=[["batang","ekor","helai"],["ekor","batang","buah"],["menyapu","bersapu","penyapu"],["membuang","cantik","meja"],["ringan tulang","panjang tangan","besar kepala"],["kepala batu","murah hati","hati emas"],["naik angin","angkat kaki","buah tangan"],["mulutmu harimaumu","ada udang di sebalik batu","bagai aur dengan tebing"],["berat sama dipikul, ringan sama dijinjing","alang-alang menyelam, biar sampai ke dasar","tong kosong nyaring bunyinya"],["sehari selembar benang, lama-lama menjadi kain","tong kosong nyaring bunyinya","seperti katak di bawah tempurung"],["air","berlari","cantik"],["sehelai","seekor","sebatang"],["bersih","membersihkan","pembersih"],["berlari","melari","larian"]];
+var cz=document.getElementById('cz'),cs=document.getElementById('czs');
+function build(){cs.textContent='';cz.innerHTML=P.map(function(t){return '<p>'+t.replace(/\{(\d+)\}/g,function(m,n){var o=A[+n].slice().sort(function(){return Math.random()-.5});
+return '<select class="bl" data-n="'+n+'" aria-label="Tempat kosong '+(+n+1)+'"><option value="">pilih</option>'+o.map(function(w){return '<option>'+w+'</option>'}).join('')+'</select>'})+'</p>'}).join('')}
+document.getElementById('czc').onclick=function(){var ok=0,em=0;[].forEach.call(cz.querySelectorAll('select'),function(s){var a=A[+s.dataset.n][0],n=s.nextElementSibling;if(n&&n.className==='ans')n.remove();s.classList.remove('ok','no');
+if(!s.value){em++;return}if(s.value===a){ok++;s.classList.add('ok')}else{s.classList.add('no');var m=document.createElement('small');m.className='ans';m.textContent=' ('+a+') ';s.after(m)}});
+if(!em)rek('Uji Minda',ok,A.length);cs.textContent=em?'Masih ada '+em+' tempat kosong. Isi semua dahulu, kemudian semak.':'Markah anda: '+ok+' / '+A.length+'. '+(ok>=12?'Hebat! Minda anda sangat tajam.':ok>=8?'Bagus! Cuba lagi untuk markah yang lebih tinggi.':'Jangan putus asa. Baca semula topik di atas dan cuba lagi.')};
+document.getElementById('czr').onclick=build;build()})();
+</script>
+</body>
+</html>
